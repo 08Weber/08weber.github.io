@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Tesla-inloggning</title>
+<body style="font:18px -apple-system,sans-serif;background:#0b0d10;color:#e8eaed;display:grid;place-items:center;height:90vh">
+<p id="m">Skickar inloggningen vidare till din Mac…</p>
+<script>
+  // Forwards Tesla's OAuth redirect to the local helper on this computer.
+  location.replace("http://localhost:8765/callback" + location.search);
+</script>
